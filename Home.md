@@ -1,2 +1,1 @@
-
-![](https://github.com/Tanuja54/Zomato-Data-Analysis_Using-Power-BI)
+![](https://raw.githubusercontent.com/Tanuja54/TanujaSawant-Profil-/refs/heads/main/Black%20%26%20White%20Modern%20Minimalist%20Data%20Analyst%20LinkedIn%20Banner_20250702_104705_0000.png)
