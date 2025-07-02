@@ -2,8 +2,11 @@
 
 ## Hi , I am Tanuja Sawant
 
+Experienced Data Analyst with 3 years of expertise in data analysis, reporting automation, and dashboard development. Proficient in Power BI, Excel (including VBA), Power Query, and SQL, with a strong focus on transforming data into actionable insights.
 
-Driven and analytical Data Analyst with 3+ Years of experience, leveraging expertise in Excel, Power BI, Tableau, and SQL to transform data into actionable insights. Proven ability to gather, clean, analyze, and visualize data to support informed decision-making across various business functions. Possesses strong analytical skills, excellent communication, and a passion for extracting hidden value from information.
+Skilled in building interactive dashboards, automating repetitive reporting tasks, and optimizing data workflows to improve efficiency and accuracy. Successfully collaborated with cross-functional teams to deliver data solutions that support strategic decision-making.
+
+Passionate about solving problems through data and continuously exploring ways to improve business processes through analytics
 
 👨‍💻 All of my projects are available at https://peerlist.io/tss921091
 
