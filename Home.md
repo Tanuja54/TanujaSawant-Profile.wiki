@@ -15,7 +15,7 @@ https://peerlist.io/tss921091
 tanujasawant296@gmail.com
 
 ### 📄 Know about my experiences
-[https://drive.google.com/file/d/16GDY9bqG366SVdKqNE3xA84d-_K4hoLj/view?usp=drivesdk](https://drive.google.com/file/d/16GDY9bqG366SVdKqNE3xA84d-_K4hoLj/view?usp=drivesdk)
+[CV Link](https://drive.google.com/file/d/16GDY9bqG366SVdKqNE3xA84d-_K4hoLj/view?usp=drivesdk)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
